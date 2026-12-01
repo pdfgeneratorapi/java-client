@@ -1,8 +1,8 @@
 # pdf-generator-api
 
 PDF Generator API
-- API version: 4.0.35
-  - Build date: 2026-11-19T19:56:50.729379022Z[Etc/UTC]
+- API version: 4.0.36
+  - Build date: 2026-12-01T12:24:15.863444899Z[Etc/UTC]
   - Generator version: 7.14.0
 
 # Introduction
@@ -288,7 +288,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.pdfgeneratorapi</groupId>
   <artifactId>pdf-generator-api</artifactId>
-  <version>8.0.35</version>
+  <version>8.0.36</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -304,7 +304,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.pdfgeneratorapi:pdf-generator-api:8.0.35"
+     implementation "com.pdfgeneratorapi:pdf-generator-api:8.0.36"
   }
 ```
 
@@ -318,7 +318,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/pdf-generator-api-8.0.35.jar`
+* `target/pdf-generator-api-8.0.36.jar`
 * `target/lib/*.jar`
 
 ## Getting Started
@@ -409,6 +409,7 @@ Class | Method | HTTP request | Description
 *ServicesApi* | [**optimizeDocument**](docs/ServicesApi.md#optimizeDocument) | **POST** /pdfservices/optimize | Optimize document
 *TemplateLibraryApi* | [**getTemplateLibrary**](docs/TemplateLibraryApi.md#getTemplateLibrary) | **GET** /templates/library | Get template library
 *TemplateLibraryApi* | [**getTemplateLibraryItem**](docs/TemplateLibraryApi.md#getTemplateLibraryItem) | **GET** /templates/library/{publicId} | Open template from the library
+*TemplateLibraryApi* | [**getTemplateLibraryItems**](docs/TemplateLibraryApi.md#getTemplateLibraryItems) | **GET** /templates/library/items | Open several templates from the library
 *TemplateVersionsApi* | [**deleteTemplateVersion**](docs/TemplateVersionsApi.md#deleteTemplateVersion) | **DELETE** /templates/{templateId}/versions/{templateVersion} | Delete template version
 *TemplateVersionsApi* | [**getTemplateVersion**](docs/TemplateVersionsApi.md#getTemplateVersion) | **GET** /templates/{templateId}/versions/{templateVersion} | Get template version
 *TemplateVersionsApi* | [**listTemplateVersions**](docs/TemplateVersionsApi.md#listTemplateVersions) | **GET** /templates/{templateId}/versions | List template versions
@@ -421,6 +422,7 @@ Class | Method | HTTP request | Description
 *TemplatesApi* | [**getTemplateSchema**](docs/TemplatesApi.md#getTemplateSchema) | **GET** /templates/schema | Get schema
 *TemplatesApi* | [**getTemplates**](docs/TemplatesApi.md#getTemplates) | **GET** /templates | Get templates
 *TemplatesApi* | [**importTemplate**](docs/TemplatesApi.md#importTemplate) | **POST** /templates/import | Import template
+*TemplatesApi* | [**measureText**](docs/TemplatesApi.md#measureText) | **POST** /templates/measure-text | Measure text
 *TemplatesApi* | [**openEditor**](docs/TemplatesApi.md#openEditor) | **POST** /templates/{templateId}/editor | Open editor
 *TemplatesApi* | [**updateTemplate**](docs/TemplatesApi.md#updateTemplate) | **PUT** /templates/{templateId} | Update template
 *TemplatesApi* | [**validateTemplate**](docs/TemplatesApi.md#validateTemplate) | **POST** /templates/validate | Validate template
@@ -496,6 +498,7 @@ Class | Method | HTTP request | Description
  - [GetFormSchema200Response](docs/GetFormSchema200Response.md)
  - [GetStatus200Response](docs/GetStatus200Response.md)
  - [GetTemplateLibrary200Response](docs/GetTemplateLibrary200Response.md)
+ - [GetTemplateLibraryItems200Response](docs/GetTemplateLibraryItems200Response.md)
  - [GetTemplateSchema200Response](docs/GetTemplateSchema200Response.md)
  - [ImportFormBase64](docs/ImportFormBase64.md)
  - [ImportFormRequest](docs/ImportFormRequest.md)
@@ -544,6 +547,11 @@ Class | Method | HTTP request | Description
  - [MakeAccessibleBase64](docs/MakeAccessibleBase64.md)
  - [MakeAccessibleRequest](docs/MakeAccessibleRequest.md)
  - [MakeAccessibleUrl](docs/MakeAccessibleUrl.md)
+ - [MeasureText200Response](docs/MeasureText200Response.md)
+ - [MeasureText200ResponseMeta](docs/MeasureText200ResponseMeta.md)
+ - [MeasureText200ResponseResponseInner](docs/MeasureText200ResponseResponseInner.md)
+ - [MeasureTextRequest](docs/MeasureTextRequest.md)
+ - [MeasureTextRequestTextsInner](docs/MeasureTextRequestTextsInner.md)
  - [MetadataParam](docs/MetadataParam.md)
  - [OpenEditorRequest](docs/OpenEditorRequest.md)
  - [OpenEditorRequestData](docs/OpenEditorRequestData.md)

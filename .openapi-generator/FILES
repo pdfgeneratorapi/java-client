@@ -76,6 +76,7 @@ docs/GetFonts200Response.md
 docs/GetFormSchema200Response.md
 docs/GetStatus200Response.md
 docs/GetTemplateLibrary200Response.md
+docs/GetTemplateLibraryItems200Response.md
 docs/GetTemplateSchema200Response.md
 docs/ImportFormBase64.md
 docs/ImportFormRequest.md
@@ -124,6 +125,11 @@ docs/KeyFieldParam.md
 docs/MakeAccessibleBase64.md
 docs/MakeAccessibleRequest.md
 docs/MakeAccessibleUrl.md
+docs/MeasureText200Response.md
+docs/MeasureText200ResponseMeta.md
+docs/MeasureText200ResponseResponseInner.md
+docs/MeasureTextRequest.md
+docs/MeasureTextRequestTextsInner.md
 docs/MetadataParam.md
 docs/MiscApi.md
 docs/OpenEditorRequest.md
@@ -273,6 +279,7 @@ src/main/java/com/pdfgeneratorapi/client/model/GetFonts200Response.java
 src/main/java/com/pdfgeneratorapi/client/model/GetFormSchema200Response.java
 src/main/java/com/pdfgeneratorapi/client/model/GetStatus200Response.java
 src/main/java/com/pdfgeneratorapi/client/model/GetTemplateLibrary200Response.java
+src/main/java/com/pdfgeneratorapi/client/model/GetTemplateLibraryItems200Response.java
 src/main/java/com/pdfgeneratorapi/client/model/GetTemplateSchema200Response.java
 src/main/java/com/pdfgeneratorapi/client/model/ImportFormBase64.java
 src/main/java/com/pdfgeneratorapi/client/model/ImportFormRequest.java
@@ -321,6 +328,11 @@ src/main/java/com/pdfgeneratorapi/client/model/KeyFieldParam.java
 src/main/java/com/pdfgeneratorapi/client/model/MakeAccessibleBase64.java
 src/main/java/com/pdfgeneratorapi/client/model/MakeAccessibleRequest.java
 src/main/java/com/pdfgeneratorapi/client/model/MakeAccessibleUrl.java
+src/main/java/com/pdfgeneratorapi/client/model/MeasureText200Response.java
+src/main/java/com/pdfgeneratorapi/client/model/MeasureText200ResponseMeta.java
+src/main/java/com/pdfgeneratorapi/client/model/MeasureText200ResponseResponseInner.java
+src/main/java/com/pdfgeneratorapi/client/model/MeasureTextRequest.java
+src/main/java/com/pdfgeneratorapi/client/model/MeasureTextRequestTextsInner.java
 src/main/java/com/pdfgeneratorapi/client/model/MetadataParam.java
 src/main/java/com/pdfgeneratorapi/client/model/OpenEditorRequest.java
 src/main/java/com/pdfgeneratorapi/client/model/OpenEditorRequestData.java
@@ -437,6 +449,7 @@ src/test/java/com/pdfgeneratorapi/client/model/GetFonts200ResponseTest.java
 src/test/java/com/pdfgeneratorapi/client/model/GetFormSchema200ResponseTest.java
 src/test/java/com/pdfgeneratorapi/client/model/GetStatus200ResponseTest.java
 src/test/java/com/pdfgeneratorapi/client/model/GetTemplateLibrary200ResponseTest.java
+src/test/java/com/pdfgeneratorapi/client/model/GetTemplateLibraryItems200ResponseTest.java
 src/test/java/com/pdfgeneratorapi/client/model/GetTemplateSchema200ResponseTest.java
 src/test/java/com/pdfgeneratorapi/client/model/ImportFormBase64Test.java
 src/test/java/com/pdfgeneratorapi/client/model/ImportFormRequestTest.java
@@ -485,6 +498,11 @@ src/test/java/com/pdfgeneratorapi/client/model/KeyFieldParamTest.java
 src/test/java/com/pdfgeneratorapi/client/model/MakeAccessibleBase64Test.java
 src/test/java/com/pdfgeneratorapi/client/model/MakeAccessibleRequestTest.java
 src/test/java/com/pdfgeneratorapi/client/model/MakeAccessibleUrlTest.java
+src/test/java/com/pdfgeneratorapi/client/model/MeasureText200ResponseMetaTest.java
+src/test/java/com/pdfgeneratorapi/client/model/MeasureText200ResponseResponseInnerTest.java
+src/test/java/com/pdfgeneratorapi/client/model/MeasureText200ResponseTest.java
+src/test/java/com/pdfgeneratorapi/client/model/MeasureTextRequestTest.java
+src/test/java/com/pdfgeneratorapi/client/model/MeasureTextRequestTextsInnerTest.java
 src/test/java/com/pdfgeneratorapi/client/model/MetadataParamTest.java
 src/test/java/com/pdfgeneratorapi/client/model/OpenEditorRequestDataTest.java
 src/test/java/com/pdfgeneratorapi/client/model/OpenEditorRequestTest.java

@@ -2,7 +2,7 @@
 
 # TemplateParam
 
-Template id, version, version id and data
+Template id, version id and data
 
 ## Properties
 

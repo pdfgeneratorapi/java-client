@@ -86,7 +86,7 @@ null (empty response body)
 
 <a id="getTemplateVersion"></a>
 # **getTemplateVersion**
-> InlineObject18 getTemplateVersion(templateId, templateVersion)
+> InlineObject18 getTemplateVersion(templateId, templateVersion, images)
 
 Get template version
 
@@ -114,8 +114,9 @@ public class Example {
     TemplateVersionsApi apiInstance = new TemplateVersionsApi(defaultClient);
     Integer templateId = 19375; // Integer | Template unique identifier
     Integer templateVersion = 56; // Integer | Unique ID of the template version.
+    String images = "include"; // String | `omit` replaces every file embedded in the definition with a short marker naming its type and size, such as `[omitted: image/png, 48 KB]`: an image given as a data URI (a component's `value`, a page's `backgroundImage`, an entry of `resources`) and the `backgroundPdf`. The rest of the definition is unchanged. A definition that still carries a marker cannot be saved: read the template with its images to change it, or change it with the template builder. `include`, the default, returns the definition whole. 
     try {
-      InlineObject18 result = apiInstance.getTemplateVersion(templateId, templateVersion);
+      InlineObject18 result = apiInstance.getTemplateVersion(templateId, templateVersion, images);
       System.out.println(result);
     } catch (ApiException e) {
       System.err.println("Exception when calling TemplateVersionsApi#getTemplateVersion");
@@ -134,6 +135,7 @@ public class Example {
 |------------- | ------------- | ------------- | -------------|
 | **templateId** | **Integer**| Template unique identifier | |
 | **templateVersion** | **Integer**| Unique ID of the template version. | |
+| **images** | **String**| &#x60;omit&#x60; replaces every file embedded in the definition with a short marker naming its type and size, such as &#x60;[omitted: image/png, 48 KB]&#x60;: an image given as a data URI (a component&#39;s &#x60;value&#x60;, a page&#39;s &#x60;backgroundImage&#x60;, an entry of &#x60;resources&#x60;) and the &#x60;backgroundPdf&#x60;. The rest of the definition is unchanged. A definition that still carries a marker cannot be saved: read the template with its images to change it, or change it with the template builder. &#x60;include&#x60;, the default, returns the definition whole.  | [optional] [default to include] [enum: include, omit] |
 
 ### Return type
 
