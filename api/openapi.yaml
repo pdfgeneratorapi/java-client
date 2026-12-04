@@ -255,7 +255,7 @@ info:
     name: MIT
     url: https://opensource.org/licenses/MIT
   title: PDF Generator API
-  version: 4.0.36
+  version: 4.0.37
   x-logo:
     url: https://d2304hinatgg5e.cloudfront.net/images/logo/300X90.png
     backgroundColor: "#00d9b5"
@@ -16373,6 +16373,21 @@ components:
         editable:
           default: true
           type: boolean
+        signature_type:
+          description: "How the document is signed: `draw`, the signer draws their\
+            \ signature; `simple-electronic-signature`, the signed document is sealed\
+            \ with a Simple Electronic Signature; `draw-simple-electronic-signature`,\
+            \ both. Null for the organization's signing settings. The two with a Simple\
+            \ Electronic Signature need it on the pricing plan; without it, the request\
+            \ is refused with a 422."
+          enum:
+          - draw
+          - simple-electronic-signature
+          - draw-simple-electronic-signature
+          - null
+          example: draw-simple-electronic-signature
+          nullable: true
+          type: string
       type: object
     statusParam:
       default: ok
