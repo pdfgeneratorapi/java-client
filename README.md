@@ -1,8 +1,8 @@
 # pdf-generator-api
 
 PDF Generator API
-- API version: 4.0.37
-  - Build date: 2026-12-04T07:30:16.103244745Z[Etc/UTC]
+- API version: 4.0.39
+  - Build date: 2026-12-11T05:16:42.096013776Z[Etc/UTC]
   - Generator version: 7.14.0
 
 # Introduction
@@ -288,7 +288,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.pdfgeneratorapi</groupId>
   <artifactId>pdf-generator-api</artifactId>
-  <version>8.0.37</version>
+  <version>8.0.39</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -304,7 +304,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.pdfgeneratorapi:pdf-generator-api:8.0.37"
+     implementation "com.pdfgeneratorapi:pdf-generator-api:8.0.39"
   }
 ```
 
@@ -318,7 +318,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/pdf-generator-api-8.0.37.jar`
+* `target/pdf-generator-api-8.0.39.jar`
 * `target/lib/*.jar`
 
 ## Getting Started
@@ -407,6 +407,8 @@ Class | Method | HTTP request | Description
 *ServicesApi* | [**fillFormFields**](docs/ServicesApi.md#fillFormFields) | **POST** /pdfservices/form/fill | Fill form fields
 *ServicesApi* | [**makeAccessible**](docs/ServicesApi.md#makeAccessible) | **POST** /pdfservices/make-accessible | Make accessible
 *ServicesApi* | [**optimizeDocument**](docs/ServicesApi.md#optimizeDocument) | **POST** /pdfservices/optimize | Optimize document
+*ServicesApi* | [**signDocument**](docs/ServicesApi.md#signDocument) | **POST** /pdfservices/sign | Sign document
+*ServicesApi* | [**validatePdfSignatures**](docs/ServicesApi.md#validatePdfSignatures) | **POST** /pdfservices/signatures | Validate PDF signatures
 *TemplateLibraryApi* | [**getTemplateLibrary**](docs/TemplateLibraryApi.md#getTemplateLibrary) | **GET** /templates/library | Get template library
 *TemplateLibraryApi* | [**getTemplateLibraryItem**](docs/TemplateLibraryApi.md#getTemplateLibraryItem) | **GET** /templates/library/{publicId} | Open template from the library
 *TemplateLibraryApi* | [**getTemplateLibraryItems**](docs/TemplateLibraryApi.md#getTemplateLibraryItems) | **GET** /templates/library/items | Open several templates from the library
@@ -563,6 +565,16 @@ Class | Method | HTTP request | Description
  - [PrefillParam](docs/PrefillParam.md)
  - [PromoteTemplateVersion200Response](docs/PromoteTemplateVersion200Response.md)
  - [PublicTemplateLibraryItem](docs/PublicTemplateLibraryItem.md)
+ - [SignBase64](docs/SignBase64.md)
+ - [SignDocumentRequest](docs/SignDocumentRequest.md)
+ - [SignUrl](docs/SignUrl.md)
+ - [SignatureImageBase64](docs/SignatureImageBase64.md)
+ - [SignatureImageUrl](docs/SignatureImageUrl.md)
+ - [SignatureLocationParam](docs/SignatureLocationParam.md)
+ - [SignatureParam](docs/SignatureParam.md)
+ - [SignatureValidationBase64](docs/SignatureValidationBase64.md)
+ - [SignatureValidationUrl](docs/SignatureValidationUrl.md)
+ - [SignerParam](docs/SignerParam.md)
  - [StatusParam](docs/StatusParam.md)
  - [StoreDocumentRequest](docs/StoreDocumentRequest.md)
  - [Template](docs/Template.md)
@@ -582,6 +594,7 @@ Class | Method | HTTP request | Description
  - [TemplateVersion](docs/TemplateVersion.md)
  - [TemplateVersionCollection](docs/TemplateVersionCollection.md)
  - [TemplateVersionCollectionMeta](docs/TemplateVersionCollectionMeta.md)
+ - [ValidatePdfSignaturesRequest](docs/ValidatePdfSignaturesRequest.md)
  - [ValidationError](docs/ValidationError.md)
  - [WatermarkBase64](docs/WatermarkBase64.md)
  - [WatermarkFileUrl](docs/WatermarkFileUrl.md)
