@@ -1,8 +1,8 @@
 # pdf-generator-api
 
 PDF Generator API
-- API version: 4.0.39
-  - Build date: 2026-12-11T05:16:42.096013776Z[Etc/UTC]
+- API version: 4.0.40
+  - Build date: 2026-12-17T17:38:54.583710856Z[Etc/UTC]
   - Generator version: 7.14.0
 
 # Introduction
@@ -288,7 +288,7 @@ Add this dependency to your project's POM:
 <dependency>
   <groupId>com.pdfgeneratorapi</groupId>
   <artifactId>pdf-generator-api</artifactId>
-  <version>8.0.39</version>
+  <version>8.0.40</version>
   <scope>compile</scope>
 </dependency>
 ```
@@ -304,7 +304,7 @@ Add this dependency to your project's build file:
   }
 
   dependencies {
-     implementation "com.pdfgeneratorapi:pdf-generator-api:8.0.39"
+     implementation "com.pdfgeneratorapi:pdf-generator-api:8.0.40"
   }
 ```
 
@@ -318,7 +318,7 @@ mvn clean package
 
 Then manually install the following JARs:
 
-* `target/pdf-generator-api-8.0.39.jar`
+* `target/pdf-generator-api-8.0.40.jar`
 * `target/lib/*.jar`
 
 ## Getting Started
